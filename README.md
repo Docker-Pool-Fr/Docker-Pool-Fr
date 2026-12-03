@@ -1,3 +1,1 @@
-# Hello, World!
-
-Bienvenue chez **Docker-Pool-Fr**.
+![Hello, World! — Docker-Pool-Fr](assets/hello-world.gif)
